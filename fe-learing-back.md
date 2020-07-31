@@ -1,0 +1,70 @@
+# apiとデータ
+
+## signup
+- uri: /signup
+- postするdata
+　- email string
+　- username string
+　- password string
+
+- response
+ - okかerr
+
+## signin
+- uri: /signin
+- postするdata
+ - email string
+ - password string
+
+- response
+ - sessionID string
+
+## signout
+- uri: /signout
+- 削除するdata
+ - sessionID
+
+## getQuestionIds
+- uri: /question_ids
+- Postするdata
+ - solved_ids list
+ - question_ids list
+ - sessionid
+## getQuestion
+- uri: /question?id=[questionID]
+ - method: GET
+- 取得できるdata
+ - questionID uint
+ - question string
+ - qimg_path []string
+ - ans_list []string
+ - aimg_list []string
+ - season string
+ - question_num string
+ - genre string
+
+## checkAnswer
+- uri: /check_answer
+- Postするdata
+ - question_id uint
+ - user_id uint
+ - other_focus_second uint
+ - memo_log string
+ - user_answer string
+ - start_time
+ - end_time
+- responsedata
+ - result string
+ - answer string
+
+## checkAnswerSection
+- uri: /check_answer_section
+- postするdata
+ - start_time time
+ - end_time time
+ - other_focus_second uint
+ - answer_result_ids []uint
+ - user_id uint
+ - correct_answer_number uint
+- response 
+ - ok sting
