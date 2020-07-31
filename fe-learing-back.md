@@ -72,9 +72,9 @@
 ## saveQuestionnaire
 - uri: save_questionnaire
 - postするdata
- - concentration uint 1から10
- - while_doing bool
- - cheating bool
- - nonsense bool
- - user_id uint
- - answer_result_section_id uint
+  - concentration uint 1から10
+  - while_doing bool
+  - cheating bool
+  - nonsense bool
+  - user_id uint
+  - answer_result_section_id uint
