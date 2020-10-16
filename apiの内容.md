@@ -81,3 +81,12 @@
   - nonsense bool // デタラメ
   - user_id uint
   - answer_result_section_id uint
+
+## initFrequency
+- uri: init_frequency
+- postするdata
+  - user_id uint
+  - max_blink_frequency
+  - min_blink_frequency
+  - max_face_move_frequency
+  - min_face_move_frequency
